@@ -6,14 +6,14 @@
 
 # 💫 About Me
 
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=👨🏻‍💻+Flutter+Developer+%7C+Cross-Platform+Expert;🚀+1%2B+Years+of+Hands-on+Experience;🔥+Building+Scalable+%26+High-Performance+Apps;🎨+Passionate+about+UI%2FUX+%26+Clean+Code;🤝+Collaborating+on+AI%2C+Automation+%26+Innovation" alt="Typing SVG" /> </p>
+<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=👨🏻‍💻+Flutter+Developer+%7C+Cross-Platform+Expert;🚀+2.6+%2B+Years+of+Hands-on+Experience;🔥+Building+Scalable+%26+High-Performance+Apps;🎨+Passionate+about+UI%2FUX+%26+Clean+Code;🤝+Collaborating+on+AI%2C+Automation+%26+Innovation" alt="Typing SVG" /> </p>
 
 ---
 
 🙋🏻‍♂️ **Hey Everyone!** <br><br>
 👨🏻‍💼 I am **Aditya Vishwakarma**<br>
 🎓 Completed **Masters and Bachelors in Computer Science**<br>
-👨🏻‍💻 Currently working as a **Software Engineer at Techriigour IT Solutions**, building production-ready apps with **Flutter, Firebase, and scalable APIs**.<br>
+👨🏻‍💻 Currently working as a **Mobile App Developer at SP TransactionHub Technologies**, building production-ready Fintech apps with **Flutter, Firebase, Third party SDK's, APIs**.<br>
 🤝 I’m looking to **collaborate** on cross-platform mobile applications using **Flutter & React frameworks**.<br>
 ⚡ Exploring **AI integration, automation (n8n, LangChain), and advanced Flutter features** to push the boundaries of mobile app development.<br>
 
